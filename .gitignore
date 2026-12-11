@@ -1,0 +1,39 @@
+# Каталоги сборки Qt/qmake
+build/
+build-*/
+debug/
+release/
+*.debug
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Файлы, создаваемые qmake
+Makefile
+Makefile.*
+*.pro.user
+*.pro.user.*
+.qmake.stash
+qrc_*.cpp
+moc_*.cpp
+moc_*.h
+ui_*.h
+
+# Настройки и данные приложения
+*.ini
+settings/
+cache/
+diary.json
+*.cache.json
+
+# Среда разработки и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
